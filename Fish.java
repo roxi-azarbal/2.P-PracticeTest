@@ -80,7 +80,7 @@ public class Fish {
 
         for (int i = 0; i < feedings.length; i++) {
             if (feedings[i] > 0) {
-                highest = feedings[i];
+                highest = i;
             }
         }
 
