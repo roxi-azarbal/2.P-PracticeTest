@@ -4,6 +4,7 @@ public class RareFish extends Fish {
     // REQ 12
     public RareFish(String name, String species, String origin) {
         super(name, species);
+        this.origin = origin;
     }
 
     public String getOrigin() {

@@ -48,15 +48,16 @@ public class Tank {
 
     // REQ 16
     public String toString() {
-        String result = "[";
+        String result = "";
+
         for (int i = 0; i < residents.length; i++) {
             result += residents[i].getName();
             if (i != residents.length - 1) {
                 result += ", ";
             }
         }
-        result += "]";
-        return tankName + result;
+
+        return "[" + tankName + result + "]";
     }
 
     // Stretch

@@ -76,13 +76,13 @@ public class Fish {
 
     // REQ 09
     public Integer lastFeeding() {
-        int highest = 0;
+        int highest = null;
         for (int i = 0; i < feedings.length; i++) {
             if (feedings[i] > 0) {
                 highest = feedings[i];
             }
         }
-        return highest;
+        return null;
     }
 
     // REQ 10
@@ -92,6 +92,6 @@ public class Fish {
 
     // REQ 11
     public boolean equals(Fish other) {
-        return !other.equals(null) && name.equals(other.name) && species.equals(other.species);
+        return other != null && name.equals(other.name) && species.equals(other.species);
     }
 }
