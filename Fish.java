@@ -76,13 +76,15 @@ public class Fish {
 
     // REQ 09
     public Integer lastFeeding() {
-        int highest = null;
+        Integer highest = null;
+
         for (int i = 0; i < feedings.length; i++) {
             if (feedings[i] > 0) {
                 highest = feedings[i];
             }
         }
-        return null;
+
+        return highest;
     }
 
     // REQ 10
