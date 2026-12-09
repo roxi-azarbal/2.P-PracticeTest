@@ -52,7 +52,7 @@ public class Tank {
         boolean first = true;
 
         for (int i = 0; i < residents.length; i++) {
-            if (residents[i] != null && i != residents.length - 1) {
+            if (residents[i] != null) {
                 if (!first) {
                     result += ", ";
                 }
